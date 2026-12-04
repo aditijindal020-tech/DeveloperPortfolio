@@ -2,7 +2,7 @@
 
 Welcome to my DeveloperPortfolio.
 
-This repository documents my learning and practical work in Linux, Shell Scripting, APIs, GitHub, and professional development.
+This repository documents my learning journey and practical work in Linux, Shell Scripting, APIs, GitHub, and professional development as a Computer Science Engineering student.
 
 ## Sections
 
@@ -13,5 +13,17 @@ This repository documents my learning and practical work in Linux, Shell Scripti
 
 ## Profiles
 
-- GitHub: https://github.com/YOUR_USERNAME
-- LinkedIn: YOUR_LINKEDIN_URL
+- GitHub: https://github.com/aditijindal020-tech
+- LinkedIn: https://www.linkedin.com/in/aditi-jindal-a9b638420/
+
+## Repository Structure
+
+- Linux/
+- ShellScripts/
+- API/
+- Portfolio/
+- Screenshots/
+
+## About
+
+This portfolio contains practical assignments, automation scripts, API experiments, learning resources, and professional development work completed during my B.Tech journey.
