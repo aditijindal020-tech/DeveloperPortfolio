@@ -15,11 +15,8 @@ The following jq filter was used to extract selected GitHub profile information:
 
 ```text
 {name:.name, repos:.public_repos, followers:.followers, joined:.created_at}
+```
 
-Then check it:
-
-```bash
-cat API/api_summary.md
 - `.name` extracts the user's name.
 - `.public_repos` extracts the number of public repositories.
 - `.followers` extracts the follower count.
