@@ -1,0 +1,24 @@
+==========================================
+       SYSTEM INFORMATION REPORT
+==========================================
+Name: Aditi Jindal
+Roll Number: 2601730004
+Date: Fri Dec  4 18:34:00 UTC 2026
+
+---------- CPU INFORMATION ----------
+CPU Model: Intel(R) Core(TM) 5 210H
+CPU Cores: 12
+
+---------- MEMORY INFORMATION ----------
+Total Memory: 7.6Gi
+Used Memory: 532Mi
+
+---------- TOP 3 CPU PROCESSES ----------
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  24228 15468 ?        Ss   17:51   0:00 /sbin/init
+root          87  0.0  0.1  34888 12188 ?        Ss   17:51   0:00 /usr/lib/systemd/systemd-udevd
+aditiji+     706  0.0  0.0   6268  5524 pts/2    Ss   17:53   0:00 -bash
+
+==========================================
+Report generated successfully.
+==========================================
